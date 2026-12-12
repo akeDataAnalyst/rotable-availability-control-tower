@@ -2,18 +2,18 @@
 
 ## **Description**
 
-An onsite aviation maintenance supply chain analytics and control tower application for monitoring rotable component readiness, unserviceable return ageing, store inventory accuracy, receiving certificate compliance, and forward shortage risk across an airline fleet based in Abu Dhabi (`AUH`). Built around the operational workflows of a **Boeing Supply Chain Specialist (`JR2026529940` — Abu Dhabi Onsite)**, it unifies historical performance diagnostics, 4–8 week shortage forecasting, and prioritized onsite actions in a modular Python pipeline and multi-page Streamlit application.
+An onsite aviation maintenance supply chain analytics and control tower application for monitoring rotable component readiness, unserviceable return ageing, store inventory accuracy, receiving certificate compliance, and forward shortage risk across an airline fleet based in Abu Dhabi (`AUH`). Built around the operational workflows of a **Boeing Supply Chain Specialist (`JR2026529940` - Abu Dhabi Onsite)**, it unifies historical performance diagnostics, 4–8 week shortage forecasting, and prioritized onsite actions in a modular Python pipeline and multi-page Streamlit application.
 
 
 ## **Problem**
 
 Onsite airline maintenance teams face recurring material bottlenecks across maintenance checks, rotable repair loops, store rooms, and goods receiving:
 
-* **Check-Season Demand Spikes & Task Delays:** Planned `C_CHECK`, `A_CHECK`, and `LINE` maintenance tasks peak during seasonal check windows (May–June and September–October) and overlap with unscheduled and Aircraft on Ground (`AOG`) defects, causing late task starts and emergency expedites.
+* **Check-Season Demand Spikes & Task Delays:** Planned `C_CHECK`, `A_CHECK`, and `LINE` maintenance tasks peak during seasonal check windows (May - June and September–October) and overlap with unscheduled and Aircraft on Ground (`AOG`) defects, causing late task starts and emergency expedites.
 * **Slow Rotable Return Loops:** Unserviceable removals stuck in transit or at slow repair lanes (`30+` days open) tie up high-value rotables (`AED`) and constrain serviceable pool availability.
 * **Stock Discrepancies & Tied-Up Capital:** System-vs.-physical inventory mismatches (~5% of lines) create phantom stock, while slow-moving spares with zero issues over 180 days lock up working capital.
 * **Receiving Certificate Holds:** Shipments arriving with missing airworthiness certificates or physical damage trigger quarantine holds and multi-hour release delays, led by high-exception supplier `SUP-04`.
-* **Reactive Shortage Management:** Without a 4–8 week forward view combining scheduled maintenance slots with stochastic defect arrivals and inbound supply, high-risk part shortages surface too late to prevent schedule slips.
+* **Reactive Shortage Management:** Without a 4-8 week forward view combining scheduled maintenance slots with stochastic defect arrivals and inbound supply, high-risk part shortages surface too late to prevent schedule slips.
 
 ---
     
