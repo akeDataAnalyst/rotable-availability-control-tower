@@ -1,11 +1,13 @@
 # **Rotable Availability Control Tower**
-[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)]()
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://rotable-availability-control-tower-bsrejbhrdrqen9ukyhggyu.streamlit.app/)
+
 ---
 
 ## **Description**
 
 An onsite aviation maintenance supply chain analytics and control tower application for monitoring rotable component readiness, unserviceable return ageing, store inventory accuracy, receiving certificate compliance, and forward shortage risk across an airline fleet based in Abu Dhabi (`AUH`). Built around the operational workflows of a **Boeing Supply Chain Specialist (`JR2026529940` - Abu Dhabi Onsite)**, it unifies historical performance diagnostics, 4–8 week shortage forecasting, and prioritized onsite actions in a modular Python pipeline and multi-page Streamlit application.
 
+---
 
 ## **Problem**
 
