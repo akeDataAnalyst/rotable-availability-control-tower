@@ -1,0 +1,16 @@
+metric,value
+task_fill_rate,0.7147
+tasks_started,2296.0
+tasks_fully_supplied,1641.0
+aog_events,222.0
+aog_mttr_hours,7.25
+expedite_share,0.6321
+expedite_surcharge_aed,7966977.8
+inventory_accuracy,0.9506
+stock_mismatch_rate,0.0494
+min_max_compliance,0.692
+inventory_turns,0.48
+dead_stock_share_aed,0.0116
+dead_stock_value_aed,11795882.53
+receiving_ncr_rate,0.0668
+receiving_avg_fix_hours,5.9
